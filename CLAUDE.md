@@ -13,8 +13,8 @@ plantillas de issues. El README no escribe la URL del sitio para no quedar desfa
 ## Excepciones a las reglas globales
 
 - **Solo inglés.** Este repo no lleva documentos en pareja `.es.md` ni sitio en español: README,
-  CHANGELOG, documentos de comunidad, `docs/` y el sitio van solo en inglés. Las únicas piezas en
-  español son este `CLAUDE.md` y las listas del panel (`docs/tasks.md`, `docs/backlog.md`).
+  CHANGELOG, documentos de comunidad, `docs/` y el sitio van solo en inglés. Lo único en español
+  es este `CLAUDE.md`.
 - **Licencia propietaria.** El código y el contenido son de Stout Building Contractors, todos los
   derechos reservados, aunque el repo sea público. Nada de licencias abiertas.
 
@@ -62,4 +62,5 @@ Desde la raíz del repo, como usuario normal:
   `gh auth switch --user MiguelAngel-1497`.
 - Repo de solo `main`: se trabaja y se publica en `main`, sin ramas de trabajo. Cada push a `main`
   pasa el CI y despliega a Pages.
-- Tareas: `docs/tasks.md` y `docs/backlog.md`, con el panel de `~/.claude/panel/`.
+- Tareas: issues de GitHub de este repo, uno por trabajo. El repo es público: nada interno de Stout
+  en ellos.
